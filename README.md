@@ -1,4 +1,4 @@
-# 💬 Java Multi-Client Chat Application
+# 💬 Chat App With Socket Programming
 
 A real-time multi-client chat application developed in **Java** using **Socket Programming**, **Multithreading**, and **Java Swing GUI**. The application allows multiple users to communicate over a local network with real-time message broadcasting.
 
